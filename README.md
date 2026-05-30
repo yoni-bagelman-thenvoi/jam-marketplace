@@ -8,6 +8,12 @@ Claude Code plugin marketplace for the [`jam`](https://github.com/ed-lepedus-the
 
 Adds a `/band-peer` slash command that wires the current Claude Code session as a Band peer. After invocation, inbound messages directed at the session arrive automatically as `<teammate-message>` blocks; outbound is `jam send` / `jam reply`.
 
+### greenroom
+
+Adds a `/greenroom <task>` slash command that runs a [`codeband`](https://github.com/thenvoi/codeband) multi-agent coding swarm (Claude + Codex) against the current repo, with your Claude Code session as the **sole coordinator** — it owns the Band task room, is auto-woken on each swarm message, and announces the resulting PR. Bootstraps the whole stack (uv, jam, codeband, codex, gh + the codeband home + 8 registered Band agents) on first run; you only bring a Band user key, an Anthropic key, and an OpenAI key. See [`plugins/greenroom`](plugins/greenroom).
+
+To install just this plugin: `claude plugin install greenroom@jam-marketplace`.
+
 ## Install
 
 Via the `jam` CLI (recommended — does both `marketplace add` and `install` for you):

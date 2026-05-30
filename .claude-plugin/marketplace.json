@@ -18,6 +18,18 @@
       "source": "./plugins/band-peer",
       "category": "communication",
       "strict": false
+    },
+    {
+      "name": "greenroom",
+      "description": "Runs a codeband multi-agent coding swarm (Claude + Codex) against the current repo, with this Claude Code session as the sole Band coordinator. Bootstraps the codeband + jam stack on first run; you only bring a Band user key, an Anthropic key, and an OpenAI key.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Yoni Bagelman",
+        "email": "yoni.bagelman@thenvoi.com"
+      },
+      "source": "./plugins/greenroom",
+      "category": "workflow",
+      "strict": false
     }
   ]
 }

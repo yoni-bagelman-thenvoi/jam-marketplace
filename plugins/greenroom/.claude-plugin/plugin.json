@@ -1,0 +1,8 @@
+{
+  "name": "greenroom",
+  "description": "One-shot codeband swarm runner — bootstraps the codeband + jam stack on first run, then runs a Claude+Codex swarm against the current repo with this Claude Code session as the sole Band coordinator",
+  "author": {
+    "name": "Yoni Bagelman",
+    "email": "yoni.bagelman@thenvoi.com"
+  }
+}
